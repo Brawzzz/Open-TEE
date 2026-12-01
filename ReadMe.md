@@ -1,7 +1,7 @@
 ﻿
-# TEE #
+# Open-TEE #
 
-#### Customizable Rugby Kicking Tee  ####
+#### Customizable open source Rugby Kicking Tee  ####
 
 ## Description ##
 
