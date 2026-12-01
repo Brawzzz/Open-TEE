@@ -14,18 +14,21 @@ Inclinaison, height and width are configurable and can be adapted as we like.
   <img src="./photos/FLY_Z_ROTOR-2.jpg" alt="Open-TEE" width="45%"/>
 </div>
 
-The `.sc` model in `./cao/` already contain 3 different configurations : 
+- The `.sc` model in `./cao/` already contain 3 different configurations : 
 
-  - HC (High Cut) : 112 mm
-  - MC (Mid Cut)  : 92 mm 
-  - LC (Low Cut)  : 76 mm
+    - HC (High Cut) : 112 mm
+    - MC (Mid Cut)  : 92 mm 
+    - LC (Low Cut)  : 76 mm
 
-The `./export/` folder contain the ready to print files of each existing 
+- The `./export/` folder contain export 3d models of each existing 
 configuration (HC, MC, LC) as `.stl` format 
+
+- The `./slice/` folder contain the ready to print files for each existing 
+configuration (HC, MC, LC) as `.3mf` file
 
 ## Tests ##
 
-The tee aimed to be printed with TPU, on every commercial 3d priter.  
+TPU-95 is used for the frist printing tests.  
 
 <div align="center">
     <img src="./photos/FLY-Z_CAO_PORTE_PALES_v0.png" alt="Open-TEE" width="75%" /> 
