@@ -10,8 +10,8 @@ The goal of this project is to develop an open-source customizable kicking tee f
 Inclinaison, height and width are configurable and can be adapted as we like.
  
 <div align="center">
-  <img src="./photos/FLY_Z_ROTOR-1.jpg" alt="FLY-Z" width="45%"/>
-  <img src="./photos/FLY_Z_ROTOR-2.jpg" alt="FLY-Z" width="45%"/>
+  <img src="./photos/FLY_Z_ROTOR-1.jpg" alt="Open-TEE" width="45%"/>
+  <img src="./photos/FLY_Z_ROTOR-2.jpg" alt="Open-TEE" width="45%"/>
 </div>
 
 The .sc model in `./cao/` already contain 3 different configurations : 
@@ -28,8 +28,8 @@ configuration (HC, MC, LC) as `.stl` format
 The tee aimed to be printed with TPU, on every commercial 3d priter.  
 
 <div align="center">
-    <img src="./photos/FLY-Z_CAO_PORTE_PALES_v0.png" alt="FLY-Z" width="75%" /> 
-    <img src="./photos/FLY-Z_CAO_PORTE_PALES_vA.png" alt="FLY-Z" width="75%" /> 
+    <img src="./photos/FLY-Z_CAO_PORTE_PALES_v0.png" alt="Open-TEE" width="75%" /> 
+    <img src="./photos/FLY-Z_CAO_PORTE_PALES_vA.png" alt="Open-TEE" width="75%" /> 
 </div>
 
 ## References ##
