@@ -14,6 +14,15 @@ Inclinaison, height and width are configurable and can be adapted as we like.
   <img src="./photos/FLY_Z_ROTOR-2.jpg" alt="FLY-Z" width="45%"/>
 </div>
 
+The .sc model in `./cao/` already contain 3 different configurations : 
+
+  - HC (High Cut) : 112 mm
+  - MC (Mid Cut)  : 92 mm 
+  - LC (Low Cut)  : 76 mm
+
+The `./export/` folder contain the ready to print files of each existing 
+configuration (HC, MC, LC) as `.stl` format 
+
 ## Tests ##
 
 The tee aimed to be printed with TPU, on every commercial 3d priter.  
