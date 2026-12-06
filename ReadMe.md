@@ -10,8 +10,9 @@ The goal of this project is to develop an open-source customizable kicking tee f
 Inclinaison, height and width are configurable and can be adapted as we like.
  
 <div align="center">
-  <img src="./photos/FLY_Z_ROTOR-1.jpg" alt="Open-TEE" width="45%"/>
-  <img src="./photos/FLY_Z_ROTOR-2.jpg" alt="Open-TEE" width="45%"/>
+  <img src="./img/render_LC.png" alt="Open-TEE-LC" width="45%"/>
+  <img src="./img/render_MC.png" alt="Open-TEE-MC" width="45%"/>
+  <img src="./img/render_HC.png" alt="Open-TEE-HC" width="45%"/>
 </div>
 
 - The `.sc` model in `./cao/` already contain 3 different configurations : 
