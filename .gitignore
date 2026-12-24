@@ -1,5 +1,7 @@
 canvas/
-cao/OpenTee.sc.bak
+*.lock
+*.bak
+.~*
 cao/old_TeeVortex-1.0.sc
 cao/old_TeeVortex-1.1.sc
 cao/old_TeeVortex-1.2.sc
