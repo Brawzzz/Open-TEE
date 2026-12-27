@@ -7,12 +7,17 @@
 
 The goal of this project is to develop an open-source customizable kicking tee for rugby player 
 
-Inclinaison, height and width are configurable and can be adapted as we like.
+Inclinaison, height and width are configurable and can be adapted.
+
+Here three default configuration of the height : 
+1. **Low Cut (LC)** 
+2. **Mid Cut (MC)** 
+3. **High Cut (HC)** 
  
 <div align="center">
   <img src="./img/render_LC.png" alt="Open-TEE-LC" width="35%"/>
-  <img src="./img/render_MC.png" alt="Open-TEE-MC" width="32.75%"/>
-  <img src="./img/render_HC.png" alt="Open-TEE-HC" width="26.75%"/>
+  <img src="./img/render_MC.png" alt="Open-TEE-MC" width="34%"/>
+  <img src="./img/render_HC.png" alt="Open-TEE-HC" width="29%"/>
 </div>
 
 - The `.sc` model in `./cao/` already contain 3 different configurations : 
@@ -29,11 +34,16 @@ configuration (HC, MC, LC) as `.3mf` file
 
 ## Tests ##
 
-TPU-95 is used for the frist printing tests.  
+TPU-95 is used for the frist printing tests. Here some images of the results for the defautls configuartions :   
+
+1. **Low Cut (LC)**
+2. **Mid Cut (MC)**
+3. **High Cut (HC)**
 
 <div align="center">
-    <img src="./photos/FLY-Z_CAO_PORTE_PALES_v0.png" alt="Open-TEE" width="75%" /> 
-    <img src="./photos/FLY-Z_CAO_PORTE_PALES_vA.png" alt="Open-TEE" width="75%" /> 
+    <img src="" alt="print_LC.jpg" width="75%"/> 
+    <img src="./img/print_MC.jpg" alt="print_MC.jpg" width="45%" /> 
+    <img src="" alt="print_HC.jpg" width="75%"/> 
 </div>
 
 ## References ##
