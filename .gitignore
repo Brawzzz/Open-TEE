@@ -2,6 +2,9 @@ canvas/
 *.lock
 *.bak
 .~*
+img/print-HC.jpg
+img/print-LC.jpg
+img/print-MC.jpg
 cao/old_TeeVortex-1.0.sc
 cao/old_TeeVortex-1.1.sc
 cao/old_TeeVortex-1.2.sc
