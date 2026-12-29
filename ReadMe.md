@@ -34,7 +34,7 @@ configuration (HC, MC, LC) as `.3mf` file
 
 ## Tests ##
 
-TPU-95 is used for the frist printing tests. Here some images of the results for the defautls configuartions :   
+***TPU-95*** is used for the frist printing tests. Images of the results for the defautls configuartions :   
 
 1. **Low Cut (LC)**
 2. **Mid Cut (MC)**
