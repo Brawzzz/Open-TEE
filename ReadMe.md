@@ -41,12 +41,13 @@ TPU-95 is used for the frist printing tests. Here some images of the results for
 3. **High Cut (HC)**
 
 <div align="center">
-    <img src="" alt="print_LC.jpg" width="75%"/> 
-    <img src="./img/print_MC.jpg" alt="print_MC.jpg" width="45%" /> 
-    <img src="" alt="print_HC.jpg" width="75%"/> 
+    <img src="./img/print-LC.jpeg" alt="print-LC.jpeg" width="75%"/> 
+    <img src="./img/print-MC.jpeg" alt="print_MC.jpg" width="75%" /> 
+    <img src="./img/print-HC.jpeg" alt="print-HC.jpeg" width="75%"/> 
 </div>
 
 ## References ##
 
+Rugby Bricks : https://rugbybricks.com/en-eu/collections/kicking-tees
 
 
